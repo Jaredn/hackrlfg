@@ -2,7 +2,7 @@
 
 ## 1.1.0
 
-- New look: rounded, modern controls, popovers and rows.
+- Modern styling: rounded buttons, menus and rows with a cleaner look.
 - "No <your class>" toggle hides groups that already have your class.
 - "Hide classes" filter: tick any classes to hide groups with them. Hidden classes show as class icons, outlined in class colour.
 - Saved whisper message: type it once (e.g. "60 Rogue, LFG UBRS, have key") and it's filled in when you click a listing.
