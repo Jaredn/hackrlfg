@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.1.0
+
+- New look: rounded, modern controls, popovers and rows.
+- "No <your class>" toggle hides groups that already have your class.
+- "Hide classes" filter: tick any classes to hide groups with them. Hidden classes show as class icons, outlined in class colour.
+- Saved whisper message: type it once (e.g. "60 Rogue, LFG UBRS, have key") and it's filled in when you click a listing.
+- Settings (gear button or `/hlfg settings`): window scale, text size, role slot size and opening with the Group Finder.
+- Filter buttons stay in place when you toggle them.
+
 ## 1.0.0
 
 First release.
